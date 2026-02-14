@@ -1,0 +1,65 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: pink;
+    padding-top: 100px;
+}
+
+.container {
+    position: relative;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+}
+/* Heart animation */
+.heart {
+    position: absolute;
+    font-size: 20px;
+    color: #ff3366;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-50px); }
+    100% { transform: translateY(800px); }
+}
+button {
+    padding: 15px 25px;
+    font-size: 20px;
+    margin: 15px;
+    cursor: pointer;
+    border-radius: 12px;
+    border: none;
+    transition: transform 0.2s, background 0.2s;
+}
+
+/* Yes button */
+#yesBtn {
+    background: #ff3366;
+    color: white;
+}
+
+/* No button */
+#noBtn {
+    background: #cccccc;
+    color: black;
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.2);
+}
+h1 {
+    color: #ee3366;
+    font-size: 36px;
+    animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.1); }
+}
